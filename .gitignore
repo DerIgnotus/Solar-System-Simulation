@@ -1,0 +1,55 @@
+# Build folders
+/build/
+/bin/
+/out/
+/cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln
+
+# JetBrains (CLion, IntelliJ, etc.)
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Compiled objects
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# OpenGL / assets (adjust as needed)
+# Keep assets but ignore generated stuff
+assets/cache/
+assets/temp/
+
+# Model loading (Assimp etc.)
+*.import
+*.cache
+
+# Shader binaries (if you generate them)
+*.spv
+
+# Debug
+*.pdb
